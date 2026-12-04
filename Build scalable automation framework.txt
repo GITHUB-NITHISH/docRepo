@@ -1,0 +1,50 @@
+Freightcom - Logistics - canada
+
+1. Customer facing- Customer portal
+2. admin port - Backend process that control customer facing
+
+we have 6 modules to work on, out of many
+
+1. Accounts payable - A/c receivable  , Enterprise , Claims, Partner portals, Spot
+2. Sales
+3. FCHub
+4. Invoice
+5. Customer service
+6. Reporting
+
+Exploration and elaboration Phase (req analysis phase) - output is  Technical scope document (TSD)
+
+
+Accounts payable:
+
+Accounts receiable- they done
+
+
+fc -> invoice given to -> customer -> customer will do payment to -> fc
+carrier will give invoice to -> FC -> Fc will do payment to carrier
+
+
+Modules in accounts payables:
+
+
+accounts(ex: It service, accounts , rent)
+payees (ex: Kumaran,wtc,olympia
+payment methods ( CAD or USD )
+
+Accounts ->
+    Create
+    Archive
+    Restore
+    Delete
+    Search
+    Duplicate
+
+Note: Cannot delete payable accounts always
+
+
+Migration:
+
+Oracle form migration
+
+
+Informix -> dot.net
